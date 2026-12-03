@@ -1,0 +1,24 @@
+node_modules
+# build output: GitHub Actions builds the site itself (see .github/workflows/deploy.yml)
+dist
+dist-ssr
+build
+
+.env
+.env.*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode
+.idea
+# full-size original artwork files (kept locally, not deployed)
+originals/
