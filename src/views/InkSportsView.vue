@@ -212,7 +212,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 {{ t('inkSports.the_art_of_sport') }}
             </p>
 
-            <h1 class="text-4xl md:text-6xl font-medium text-[#252525] mb-6">
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-medium text-[#252525] mb-6">
                 {{ t('inkSports.sports_collection') }}
             </h1>
 
