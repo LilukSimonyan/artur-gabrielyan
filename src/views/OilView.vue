@@ -238,7 +238,6 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             type="button"
                             class="block w-full cursor-zoom-in"
                             @click="openTriptych($event.currentTarget)"
-                            data-lightbox-src="/image/oil-image/kind-indifferent-evil.jpg"
                             :aria-label="t('oil.view_kind_indifferent_and_evil')">
 
                         <div class="grid grid-cols-3 gap-3 items-center">
