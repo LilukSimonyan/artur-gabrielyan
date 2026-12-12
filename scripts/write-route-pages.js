@@ -16,12 +16,39 @@ const messages = Object.fromEntries(
 const lookup = (dict, key) => key.split('.').reduce((node, part) => node?.[part], dict)
 const escapeHtml = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
 
-function page(titleKey, locale) {
+const SITE = 'https://arturgabrielyan.com'
+
+// canonical = this page's own URL; hreflang = the same page in every language
+// (English doubles as x-default). Tells Google the three are translations,
+// not competing duplicates.
+function seoLinks(pagePath, locale) {
+  const url = (code) => SITE + localePath(pagePath, code)
+  const canonical = url(locale.code)
+  const tags = [
+    `<link rel="canonical" href="${canonical}" />`,
+    ...LOCALES.map((l) => `<link rel="alternate" hreflang="${l.htmlLang}" href="${url(l.code)}" />`),
+    `<link rel="alternate" hreflang="x-default" href="${url(LOCALES[0].code)}" />`,
+  ]
+  return { canonical, tags: tags.map((t) => `    ${t}\n`).join('') }
+}
+
+function page(titleKey, locale, pagePath) {
   const title = lookup(messages[locale.code], titleKey) ?? lookup(messages.en, titleKey)
-  return shell
+  let html = shell
     .replace(/<html lang="[^"]*">/, `<html lang="${locale.htmlLang}">`)
     .replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeHtml(title)}</title>`)
+  if (pagePath) {
+    const { canonical, tags } = seoLinks(pagePath, locale)
+    html = html
+      .replace(/<meta property="og:url" content="[^"]*"/, `<meta property="og:url" content="${canonical}"`)
+      .replace('</head>', `${tags}</head>`)
+  }
+  return html
 }
+
+// Old addresses (/hy, /aboutMeIndex.html ...) point Google at the page they redirect to
+const redirectShell = (target) =>
+  shell.replace('</head>', `    <link rel="canonical" href="${SITE}${target}" />\n</head>`)
 
 function write(url, html, { overwrite = true } = {}) {
   const file = path.join(dist, url === '/' ? 'index.html' : url.endsWith('.html') ? url : `${url}.html`)
@@ -34,11 +61,13 @@ function write(url, html, { overwrite = true } = {}) {
 let count = 0
 for (const locale of LOCALES) {
   for (const p of PAGES) {
-    if (write(localePath(p.path, locale.code), page(p.title, locale))) count++
+    if (write(localePath(p.path, locale.code), page(p.title, locale, p.path))) count++
   }
 }
 // /contact and the old /contact.html share one file: keep the real page
-for (const url of Object.keys(REDIRECTS)) if (write(url, shell, { overwrite: false })) count++
+for (const [url, target] of Object.entries(REDIRECTS)) {
+  if (write(url, redirectShell(target), { overwrite: false })) count++
+}
 
 fs.writeFileSync(path.join(dist, '404.html'), page(NOT_FOUND_TITLE, LOCALES[0]))
 console.log(`wrote ${count} route pages + 404.html`)
