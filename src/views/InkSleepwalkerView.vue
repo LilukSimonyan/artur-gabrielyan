@@ -240,7 +240,7 @@ const artworks = [
 <!-- Sleepwalker - Ink Drawings Gallery -->
 <section id="sleepwalker-gallery" class="px-6 pb-24">
     <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="gallery-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
             <!-- `wide` drawings take a whole row and keep their own proportions -->
             <article v-for="art in artworks" :key="art.key" class="group"

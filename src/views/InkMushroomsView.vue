@@ -231,7 +231,7 @@ const artworks = [
 <!-- Mushrooms - Ink Drawings Gallery -->
 <section id="mushrooms-gallery" class="px-6 pb-24">
     <div class="max-w-7xl mx-auto">
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="gallery-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
             <article v-for="art in artworks" :key="art.key" class="group">
                 <div class="aspect-[4/5] overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8">

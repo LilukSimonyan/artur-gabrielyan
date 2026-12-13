@@ -102,3 +102,19 @@ footer {
 @keyframes artwork-spin {
   to { transform: rotate(360deg); }
 }
+
+/* Album galleries: when the last row holds a single drawing, centre it.
+   Two per row (sm): span both columns at one column's width.
+   Three per row (lg): put it in the middle column. */
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .gallery-grid > :last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc((100% - 2rem) / 2);
+  }
+}
+@media (min-width: 1024px) {
+  .gallery-grid > :last-child:nth-child(3n + 1) {
+    grid-column: 2;
+  }
+}
