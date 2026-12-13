@@ -221,28 +221,28 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
                         <div class="grid grid-cols-3 gap-3 items-center">
                             <img
-                                    src="/image/oil-image/kind.jpg"
-         srcset="/image/oil-image/kind-600w.jpg 600w, /image/oil-image/kind-1200w.jpg 1200w"
+                                    src="/collections/oil/images/kind.jpg"
+         srcset="/collections/oil/images/kind-600w.jpg 600w, /collections/oil/images/kind-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/kind-full.jpg" decoding="async"
+         data-full="/collections/oil/images/kind-full.jpg" decoding="async"
                                     :alt="t('oil.kind_part_of_the_triptych')"
                                     class="w-full h-auto object-contain"
                                     loading="lazy"/>
 
                             <img
-                                    src="/image/oil-image/indifferent.jpg"
-         srcset="/image/oil-image/indifferent-600w.jpg 600w, /image/oil-image/indifferent-1200w.jpg 1200w"
+                                    src="/collections/oil/images/indifferent.jpg"
+         srcset="/collections/oil/images/indifferent-600w.jpg 600w, /collections/oil/images/indifferent-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/indifferent-full.jpg" decoding="async"
+         data-full="/collections/oil/images/indifferent-full.jpg" decoding="async"
                                     :alt="t('oil.indifferent_part_of_the_triptych')"
                                     class="w-full h-auto object-contain"
                                     loading="lazy"/>
 
                             <img
-                                    src="/image/oil-image/evil.jpg"
-         srcset="/image/oil-image/evil-600w.jpg 600w, /image/oil-image/evil-1200w.jpg 1200w"
+                                    src="/collections/oil/images/evil.jpg"
+         srcset="/collections/oil/images/evil-600w.jpg 600w, /collections/oil/images/evil-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/evil-full.jpg" decoding="async"
+         data-full="/collections/oil/images/evil-full.jpg" decoding="async"
                                     :alt="t('oil.evil_part_of_the_triptych')"
                                     class="w-full h-auto object-contain"
                                     loading="lazy"/>
@@ -272,10 +272,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_late_pregnancy_in_large')">
                         <img
-                                src="/image/oil-image/latePregnancy.jpg"
-         srcset="/image/oil-image/latePregnancy-600w.jpg 600w, /image/oil-image/latePregnancy-1200w.jpg 1200w"
+                                src="/collections/oil/images/latePregnancy.jpg"
+         srcset="/collections/oil/images/latePregnancy-600w.jpg 600w, /collections/oil/images/latePregnancy-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/latePregnancy-full.jpg" decoding="async"
+         data-full="/collections/oil/images/latePregnancy-full.jpg" decoding="async"
                                 :alt="t('oil.late_pregnancy_oil_painting_by')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -306,10 +306,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_afternoon_nap_in_large')">
                         <img
-                                src="/image/oil-image/afternoonNap.jpg"
-         srcset="/image/oil-image/afternoonNap-600w.jpg 600w, /image/oil-image/afternoonNap-1200w.jpg 1200w"
+                                src="/collections/oil/images/afternoonNap.jpg"
+         srcset="/collections/oil/images/afternoonNap-600w.jpg 600w, /collections/oil/images/afternoonNap-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/afternoonNap-full.jpg" decoding="async"
+         data-full="/collections/oil/images/afternoonNap-full.jpg" decoding="async"
                                 :alt="t('oil.afternoon_nap_oil_painting_by')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -338,10 +338,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_feminodactylus_and_spermatosaurus_i')">
                         <img
-                                src="/image/oil-image/feminodactylusAndSpermatosaurus.jpg"
-         srcset="/image/oil-image/feminodactylusAndSpermatosaurus-600w.jpg 600w, /image/oil-image/feminodactylusAndSpermatosaurus-1200w.jpg 1200w"
+                                src="/collections/oil/images/feminodactylusAndSpermatosaurus.jpg"
+         srcset="/collections/oil/images/feminodactylusAndSpermatosaurus-600w.jpg 600w, /collections/oil/images/feminodactylusAndSpermatosaurus-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/feminodactylusAndSpermatosaurus-full.jpg" decoding="async"
+         data-full="/collections/oil/images/feminodactylusAndSpermatosaurus-full.jpg" decoding="async"
                                 :alt="t('oil.feminodactylus_and_spermatosaurus_oil_pa')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -370,10 +370,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('common.view_toreador_in_large_size')">
                         <img
-                                src="/image/oil-image/toreador.jpg"
-         srcset="/image/oil-image/toreador-600w.jpg 600w, /image/oil-image/toreador-1200w.jpg 1200w"
+                                src="/collections/oil/images/toreador.jpg"
+         srcset="/collections/oil/images/toreador-600w.jpg 600w, /collections/oil/images/toreador-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/toreador-full.jpg" decoding="async"
+         data-full="/collections/oil/images/toreador-full.jpg" decoding="async"
                                 :alt="t('oil.toreador_oil_painting_by_artur')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -404,10 +404,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_misanthrope_in_large_size')">
                         <img
-                                src="/image/oil-image/misanthrope.jpg"
-         srcset="/image/oil-image/misanthrope-600w.jpg 600w, /image/oil-image/misanthrope-1200w.jpg 1200w"
+                                src="/collections/oil/images/misanthrope.jpg"
+         srcset="/collections/oil/images/misanthrope-600w.jpg 600w, /collections/oil/images/misanthrope-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/misanthrope-full.jpg" decoding="async"
+         data-full="/collections/oil/images/misanthrope-full.jpg" decoding="async"
                                 :alt="t('oil.misanthrope_oil_painting_by_artur')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -438,10 +438,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_the_holy_father_s')">
                         <img
-                                src="/image/oil-image/holyFathersStrictness.jpg"
-         srcset="/image/oil-image/holyFathersStrictness-600w.jpg 600w, /image/oil-image/holyFathersStrictness-1200w.jpg 1200w"
+                                src="/collections/oil/images/holyFathersStrictness.jpg"
+         srcset="/collections/oil/images/holyFathersStrictness-600w.jpg 600w, /collections/oil/images/holyFathersStrictness-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/holyFathersStrictness-full.jpg" decoding="async"
+         data-full="/collections/oil/images/holyFathersStrictness-full.jpg" decoding="async"
                                 :alt="t('oil.the_holy_father_s_strictness')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -472,10 +472,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_violinist_in_large_size')">
                         <img
-                                src="/image/oil-image/violinist.jpg"
-         srcset="/image/oil-image/violinist-600w.jpg 600w, /image/oil-image/violinist-1200w.jpg 1200w"
+                                src="/collections/oil/images/violinist.jpg"
+         srcset="/collections/oil/images/violinist-600w.jpg 600w, /collections/oil/images/violinist-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/violinist-full.jpg" decoding="async"
+         data-full="/collections/oil/images/violinist-full.jpg" decoding="async"
                                 :alt="t('oil.violinist_oil_painting_by_artur')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -504,10 +504,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_i_see_something_you')">
                         <img
-                                src="/image/oil-image/iSeeSomethingYouWillNeverSee.jpg"
-         srcset="/image/oil-image/iSeeSomethingYouWillNeverSee-600w.jpg 600w, /image/oil-image/iSeeSomethingYouWillNeverSee-1200w.jpg 1200w"
+                                src="/collections/oil/images/iSeeSomethingYouWillNeverSee.jpg"
+         srcset="/collections/oil/images/iSeeSomethingYouWillNeverSee-600w.jpg 600w, /collections/oil/images/iSeeSomethingYouWillNeverSee-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/iSeeSomethingYouWillNeverSee-full.jpg" decoding="async"
+         data-full="/collections/oil/images/iSeeSomethingYouWillNeverSee-full.jpg" decoding="async"
                                 :alt="t('oil.i_see_something_you_will')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -536,10 +536,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_collector_in_large_size')">
                         <img
-                                src="/image/oil-image/collector.jpg"
-         srcset="/image/oil-image/collector-600w.jpg 600w, /image/oil-image/collector-1200w.jpg 1200w"
+                                src="/collections/oil/images/collector.jpg"
+         srcset="/collections/oil/images/collector-600w.jpg 600w, /collections/oil/images/collector-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/collector-full.jpg" decoding="async"
+         data-full="/collections/oil/images/collector-full.jpg" decoding="async"
                                 :alt="t('oil.collector_oil_painting_by_artur')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -568,10 +568,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('common.view_swimmers_in_large_size')">
                         <img
-                                src="/image/oil-image/swimmers.jpg"
-         srcset="/image/oil-image/swimmers-600w.jpg 600w, /image/oil-image/swimmers-1200w.jpg 1200w"
+                                src="/collections/oil/images/swimmers.jpg"
+         srcset="/collections/oil/images/swimmers-600w.jpg 600w, /collections/oil/images/swimmers-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/swimmers-full.jpg" decoding="async"
+         data-full="/collections/oil/images/swimmers-full.jpg" decoding="async"
                                 :alt="t('oil.at_your_feet_oil_painting')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -600,10 +600,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_jazz_cafe_in_large')">
                         <img
-                                src="/image/oil-image/jazzCafe.jpg"
-         srcset="/image/oil-image/jazzCafe-600w.jpg 600w, /image/oil-image/jazzCafe-1200w.jpg 1200w"
+                                src="/collections/oil/images/jazzCafe.jpg"
+         srcset="/collections/oil/images/jazzCafe-600w.jpg 600w, /collections/oil/images/jazzCafe-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/jazzCafe-full.jpg" decoding="async"
+         data-full="/collections/oil/images/jazzCafe-full.jpg" decoding="async"
                                 :alt="t('oil.jazz_cafe_oil_painting_by')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -632,10 +632,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_bloody_mary_in_large')">
                         <img
-                                src="/image/oil-image/bloodyMary.jpg"
-         srcset="/image/oil-image/bloodyMary-600w.jpg 600w, /image/oil-image/bloodyMary-1200w.jpg 1200w"
+                                src="/collections/oil/images/bloodyMary.jpg"
+         srcset="/collections/oil/images/bloodyMary-600w.jpg 600w, /collections/oil/images/bloodyMary-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/bloodyMary-full.jpg" decoding="async"
+         data-full="/collections/oil/images/bloodyMary-full.jpg" decoding="async"
                                 :alt="t('oil.bloody_mary_oil_painting_by')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
@@ -664,10 +664,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t('oil.view_at_your_feet_in')">
                         <img
-                                src="/image/oil-image/atYourFeet.jpg"
-         srcset="/image/oil-image/atYourFeet-600w.jpg 600w, /image/oil-image/atYourFeet-1200w.jpg 1200w"
+                                src="/collections/oil/images/atYourFeet.jpg"
+         srcset="/collections/oil/images/atYourFeet-600w.jpg 600w, /collections/oil/images/atYourFeet-1200w.jpg 1200w"
          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/oil-image/atYourFeet-full.jpg" decoding="async"
+         data-full="/collections/oil/images/atYourFeet-full.jpg" decoding="async"
                                 :alt="t('oil.at_your_feet_oil_painting')"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>

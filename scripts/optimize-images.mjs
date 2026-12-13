@@ -1,10 +1,11 @@
 // Builds web-ready artwork images from the full-size files in originals/.
 //
-//   originals/image/oil-image/kind.jpg -> public/image/oil-image/kind-600w.jpg   gallery grid (phones)
-//                                         public/image/oil-image/kind-1200w.jpg  gallery grid (retina / desktop)
-//                                         public/image/oil-image/kind.jpg        detail view on phones (3200px)
-//                                         public/image/oil-image/kind-full.jpg   detail view on larger screens:
-//                                                                                full original resolution
+//   originals/collections/oil/images/kind.jpg
+//     -> public/collections/oil/images/kind-600w.jpg   gallery grid (phones)
+//     -> public/collections/oil/images/kind-1200w.jpg  gallery grid (retina / desktop)
+//     -> public/collections/oil/images/kind.jpg        detail view on phones (3200px)
+//     -> public/collections/oil/images/kind-full.jpg   detail view on larger screens:
+//                                                        full original resolution
 //
 // Gallery files are small and quick (quality 80). Detail files are made for
 // looking closely: full 4:4:4 colour, colour profile kept, quality 88 (3200px)

@@ -24,8 +24,8 @@ Edit the line in the right file to change wording; the page markup does not need
   - `name.jpg` — 3200px version, used as a fallback when the original is not larger than that
 - The detail view opens instantly with the gallery image, then swaps in the full-resolution file
   once it has loaded (a small spinner shows meanwhile).
-- To add a painting: put the original in `originals/image/...`, run `npm run images`, then reference
-  `/image/...` in the page (copy an existing `<img>` with its `srcset` and `data-full`).
+- To add an oil painting: put the original in `originals/collections/oil/images/`, run `npm run images`, then reference
+  `/collections/oil/images/...` in the page (copy an existing `<img>` with its `srcset` and `data-full`).
 - Ink drawings: name each original after its English title in camelCase (e.g. `disinformation.JPG`,
   `shatHimself.JPG`) in `originals/collections/ink/<album>/images/`. The order, size and year are set
   in the album's page (`src/views/Ink…View.vue`), not in the file name.
