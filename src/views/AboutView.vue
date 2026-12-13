@@ -132,7 +132,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
       </a>
 
       <!-- Instagram -->
-      <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+      <a href="https://www.instagram.com/arturgabrielyangallery/"
          target="_blank"
          rel="noopener noreferrer"
          :aria-label="t('common.instagram')"
@@ -243,7 +243,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
          rel="noopener noreferrer">
         {{ t('common.telegram') }}
       </a>
-      <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+      <a href="https://www.instagram.com/arturgabrielyangallery/"
          target="_blank"
          rel="noopener noreferrer">
         {{ t('common.instagram') }}
@@ -706,7 +706,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
           {{ t('common.telegram') }}
         </a>
         <span class="text-[#c2bbb2]">•</span>
-        <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+        <a href="https://www.instagram.com/arturgabrielyangallery/"
            target="_blank"
            rel="noopener noreferrer"
            class="hover:text-[#111] transition-colors">

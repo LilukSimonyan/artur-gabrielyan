@@ -33,7 +33,7 @@ const PERSON = {
   url: `${SITE}/`,
   image: `${SITE}/image/preview.jpg`,
   sameAs: [
-    'https://www.instagram.com/arthur.gabrielyan.iron',
+    'https://www.instagram.com/arturgabrielyangallery/',
     'https://www.facebook.com/arthurgabrielyangallery',
     'https://t.me/arthurgabrielyanart',
   ],

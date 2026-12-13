@@ -119,7 +119,7 @@ const artworks = [
                 </a>
 
                 <!-- Instagram -->
-                <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+                <a href="https://www.instagram.com/arturgabrielyangallery/"
                    class="text-[#55514c] hover:text-[#111] transition-colors"
                    target="_blank"
                    rel="noopener noreferrer"
@@ -205,7 +205,7 @@ const artworks = [
 
         <div class="flex items-center gap-6">
             <a href="https://t.me/arthurgabrielyanart" class="text-[#55514c] hover:text-[#111]" target="_blank" rel="noopener noreferrer">{{ t('common.telegram') }}</a>
-            <a href="https://www.instagram.com/arthur.gabrielyan.iron" class="text-[#55514c] hover:text-[#111]" target="_blank" rel="noopener noreferrer">{{ t('common.instagram') }}</a>
+            <a href="https://www.instagram.com/arturgabrielyangallery/" class="text-[#55514c] hover:text-[#111]" target="_blank" rel="noopener noreferrer">{{ t('common.instagram') }}</a>
         </div>
 
         <LanguageSwitcher />
@@ -384,7 +384,7 @@ const artworks = [
                 {{ t('common.telegram') }}
             </a>
             <span class="text-[#c2bbb2]">•</span>
-            <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+            <a href="https://www.instagram.com/arturgabrielyangallery/"
                target="_blank"
                rel="noopener noreferrer"
                class="hover:text-[#111] transition-colors">

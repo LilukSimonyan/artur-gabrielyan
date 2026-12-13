@@ -137,7 +137,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
             </a>
 
             <!-- Instagram -->
-            <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+            <a href="https://www.instagram.com/arturgabrielyangallery/"
                target="_blank"
                rel="noopener noreferrer"
                :aria-label="t('common.instagram')"
@@ -262,7 +262,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 {{ t('common.telegram') }}
             </a>
 
-            <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+            <a href="https://www.instagram.com/arturgabrielyangallery/"
                target="_blank"
                rel="noopener noreferrer">
                 {{ t('common.instagram') }}
@@ -327,6 +327,22 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                               hover:text-[#77716b]
                               transition-colors">
                         {{ t('common.arthur_gabrielyan9_gmail_com') }}
+                    </a>
+                </div>
+
+                <div>
+                    <p class="text-sm uppercase
+                              tracking-[0.18em]
+                              text-[#99928a]">
+                        {{ t('contact.phone') }}
+                    </p>
+
+                    <a href="tel:+37441188988"
+                       class="mt-2 inline-block
+                              text-base md:text-lg
+                              hover:text-[#77716b]
+                              transition-colors">
+                        +374 41 188 988
                     </a>
                 </div>
 
@@ -540,7 +556,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 {{ t('common.telegram') }}
             </a>
             <span class="text-[#c2bbb2]">•</span>
-            <a href="https://www.instagram.com/arthur.gabrielyan.iron"
+            <a href="https://www.instagram.com/arturgabrielyangallery/"
                target="_blank"
                rel="noopener noreferrer"
                class="hover:text-[#111] transition-colors">
