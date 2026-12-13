@@ -20,7 +20,7 @@ const albums = [
   {
     key: 'sleapwalker',
     path: '/collections/ink/sleapwalker',
-    count: 15,
+    count: 16,
     years: '2004–2018',
     cover: img('sleapwalker', 'sleepwalker'),
     back: [img('sleapwalker', 'toreador1'), img('sleapwalker', 'theMisanthropesDream')],
@@ -36,7 +36,7 @@ const albums = [
   {
     key: 'constitution',
     path: '/collections/ink/constitution',
-    count: 19,
+    count: 20,
     years: '2002–2025',
     cover: img('constitution', 'theBreak'),
     back: [img('constitution', 'theDiscoverer'), img('constitution', 'urbanization')],
