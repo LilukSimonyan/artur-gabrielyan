@@ -580,6 +580,40 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 </div>
             </article>
 
+            <!-- Artwork Card: We're Calling Terminator-->
+            <article class="group">
+                <div class="aspect-[4/5] overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8">
+                    <button
+                            type="button"
+                            class="block w-full h-full cursor-zoom-in"
+                            @click="openArtwork($event.currentTarget)"
+                            :aria-label="t('inkSports.view_we_are_calling_terminator')">
+                        <img
+                                src="/collections/ink/sports/images/weAreCallingTerminator.JPG"
+         srcset="/collections/ink/sports/images/weAreCallingTerminator-600w.JPG 600w, /collections/ink/sports/images/weAreCallingTerminator-1200w.JPG 1200w"
+         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+         data-full="/collections/ink/sports/images/weAreCallingTerminator.JPG" decoding="async"
+                                :alt="t('inkSports.we_are_calling_terminator_alt')"
+                                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                                loading="lazy"/>
+                    </button>
+                </div>
+
+                <div class="pt-4">
+                    <h2 class="text-xl font-medium text-[#252525]">
+                        {{ t('inkSports.we_are_calling_terminator') }}
+                    </h2>
+
+                    <p class="mt-1 text-sm text-[#77716a]">
+                        {{ t('inkSports.we_are_calling_terminator_year') }}
+                    </p>
+
+                    <p class="mt-1 text-sm text-[#77716a]">
+                        {{ t('inkSports.we_are_calling_terminator_dimensions') }}
+                    </p>
+                </div>
+            </article>
+
         </div>
     </div>
 </section>
