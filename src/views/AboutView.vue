@@ -264,11 +264,13 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 <main>
   <!-- ABOUT THE ARTIST -->
   <section id="about" class="px-6 pt-28 pb-20 max-w-7xl mx-auto fade-in">
+    <!-- md+: two rows. Row 1 = eyebrow + name; row 2 = subtitle + text, with the photo beside it,
+         so the photo's top always lines up with the subtitle however the name wraps -->
     <div class="grid grid-cols-1 md:grid-cols-2
-            gap-14 lg:gap-20
-            items-center">
-      <!-- TEXT -->
-      <div class="order-2 md:order-1">
+            gap-x-14 lg:gap-x-20
+            items-start">
+      <!-- TITLE -->
+      <div class="order-2 md:col-start-1 md:row-start-1">
         <p class="text-sm uppercase
                   tracking-[0.22em]
                   text-[#99928a]">
@@ -280,6 +282,9 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                    tracking-tight">
           {{ t('common.artur_gabrielyan') }}
         </h1>
+      </div>
+      <!-- TEXT -->
+      <div class="order-3 md:col-start-1 md:row-start-2">
         <p class="mt-4
                   text-lg md:text-xl
                   text-[#6e6963]">
@@ -305,17 +310,20 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
         </div>
       </div>
       <!-- IMAGE -->
-      <div class="order-1 md:order-2
+      <!-- md:mt-4 matches the subtitle's mt-4, so both start at the same height -->
+      <div class="order-1 mb-14 md:mb-0 md:mt-4
+                md:col-start-2 md:row-start-2
                 flex justify-center md:justify-end">
-        <div class="w-full max-w-md
+        <!-- Photo fills the whole column (up to 576px) -->
+        <div class="w-full
                     overflow-hidden
                     rounded-2xl">
           <img
-                  src="/image/sleepwalker.JPG"
-         srcset="/image/sleepwalker-600w.JPG 600w, /image/sleepwalker-1200w.JPG 1200w"
-         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/sleepwalker-full.JPG" loading="lazy" decoding="async"
-                  :alt="t('common.artur_gabrielyan')"
+                  src="/about/images/aboutTheArtist.JPG"
+         srcset="/about/images/aboutTheArtist-600w.JPG 600w, /about/images/aboutTheArtist-1200w.JPG 1200w, /about/images/aboutTheArtist.JPG 1597w"
+         sizes="(min-width: 1280px) 576px, (min-width: 768px) 50vw, 100vw"
+         width="1597" height="1532" loading="lazy" decoding="async"
+                  :alt="t('about.artur_in_a_rocking_chair')"
                   class="w-full h-auto object-cover"
           />
         </div>
