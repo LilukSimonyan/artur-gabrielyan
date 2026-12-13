@@ -28,15 +28,15 @@ const albums = [
   {
     key: 'provocative_surrealism',
     path: '/collections/ink/provocativeSurrelism',
-    count: 9,
-    years: '2016–2023',
+    count: 10,
+    years: '2016–2025',
     cover: img('provocativeSurrelism', 'imNotAWhore'),
     back: [img('provocativeSurrelism', 'chainOfReproduction'), img('provocativeSurrelism', 'turboLover')],
   },
   {
     key: 'constitution',
     path: '/collections/ink/constitution',
-    count: 18,
+    count: 19,
     years: '2002–2025',
     cover: img('constitution', 'theBreak'),
     back: [img('constitution', 'theDiscoverer'), img('constitution', 'urbanization')],
@@ -108,8 +108,8 @@ const albums = [
   {
     key: 'sports',
     path: '/collections/ink/sports',
-    count: 11,
-    years: '2006–2008',
+    count: 12,
+    years: '2006–2020',
     cover: img('sports', 'knockout'),
     back: [img('sports', 'gymnast'), img('sports', 'wrestling')],
   },
@@ -128,6 +128,14 @@ const albums = [
     years: '2008–2016',
     cover: img('music', 'jazzCocktail'),
     back: [img('music', 'jazzCafe'), img('music', 'grandPiano')],
+  },
+  {
+    key: 'cocktails',
+    path: '/collections/ink/cocktails',
+    count: 2,
+    years: '2020–2025',
+    cover: img('cocktails', 'bloodyMary'),
+    back: [img('cocktails', 'tolerance')],
   },
 ]
 

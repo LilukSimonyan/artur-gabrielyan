@@ -218,7 +218,10 @@
     "time_and_space_album_alt": "Time and Space — ink drawing album by Artur Gabrielyan",
     "sins": "Sins",
     "explore_sins_album": "Explore Sins album",
-    "sins_album_alt": "Sins — ink drawing album by Artur Gabrielyan"
+    "sins_album_alt": "Sins — ink drawing album by Artur Gabrielyan",
+    "cocktails": "Cocktails",
+    "explore_cocktails_album": "Explore Cocktails album",
+    "cocktails_album_alt": "Cocktails — ink drawing album by Artur Gabrielyan"
   },
   "inkSports": {
     "the_art_of_sport": "The Art of Sport",
@@ -781,6 +784,20 @@
     "view_you_are_responsible_for_me": "View «You Are Responsible for Me» in large size",
     "you_are_responsible_for_me_alt": "You Are Responsible for Me — ink drawing by Artur Gabrielyan"
   },
+  "inkCocktails": {
+    "eyebrow": "Ink on paper",
+    "collection_title": "Cocktails",
+    "intro": "Explore the Cocktails collection of ink drawings by Artur Gabrielyan.",
+    "ink_on_paper": "Ink on paper",
+    "dimensions": "Dimensions:",
+    "cm": "cm",
+    "bloody_mary": "Bloody Mary",
+    "view_bloody_mary": "View «Bloody Mary» in large size",
+    "bloody_mary_alt": "Bloody Mary — ink drawing by Artur Gabrielyan",
+    "tolerance": "Tolerance",
+    "view_tolerance": "View «Tolerance» in large size",
+    "tolerance_alt": "Tolerance — ink drawing by Artur Gabrielyan"
+  },
   "wood": {
     "the_art_of_wood_sculptures": "The Art of Wood Sculptures",
     "explore_wood_sculptures_by_artur": "Explore wood sculptures by Artur Gabrielyan, where human emotion, memory, and personal experience take shape through color and texture.",
@@ -817,6 +834,7 @@
     "inkSacredLair": "Artur Gabrielyan | Ink Drawings | Sacred Lair",
     "inkWitch": "Artur Gabrielyan | Ink Drawings | Witch",
     "inkTimeAndSpace": "Artur Gabrielyan | Ink Drawings | Time and Space",
-    "inkSins": "Artur Gabrielyan | Ink Drawings | Sins"
+    "inkSins": "Artur Gabrielyan | Ink Drawings | Sins",
+    "inkCocktails": "Artur Gabrielyan | Ink Drawings | Cocktails"
   }
 }

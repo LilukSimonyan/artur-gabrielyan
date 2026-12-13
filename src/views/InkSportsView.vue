@@ -546,40 +546,6 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 </div>
             </article>
 
-            <!-- Artwork Card: Rhythmic gymnastics-->
-            <article class="group">
-                <div class="aspect-[4/5] overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8">
-                    <button
-                            type="button"
-                            class="block w-full h-full cursor-zoom-in"
-                            @click="openArtwork($event.currentTarget)"
-                            :aria-label="t('inkSports.view_rhythmic_gymnastics_in_large')">
-                        <img
-                                src="/collections/ink/sports/images/rhythmicGymnastics.JPG"
-         srcset="/collections/ink/sports/images/rhythmicGymnastics-600w.JPG 600w, /collections/ink/sports/images/rhythmicGymnastics-1200w.JPG 1200w"
-         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/collections/ink/sports/images/rhythmicGymnastics-full.JPG" decoding="async"
-                                :alt="t('inkSports.rhythmic_gymnastics_ink_drawing_by')"
-                                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
-                                loading="lazy"/>
-                    </button>
-                </div>
-
-                <div class="pt-4">
-                    <h2 class="text-xl font-medium text-[#252525]">
-                        {{ t('inkSports.rhythmic_gymnastics') }}
-                    </h2>
-
-                    <p class="mt-1 text-sm text-[#77716a]">
-                        {{ t('inkSports.2008_ink_on_paper') }}
-                    </p>
-
-                    <p class="mt-1 text-sm text-[#77716a]">
-                        {{ t('inkSports.dimensions_35_21_cm') }}
-                    </p>
-                </div>
-            </article>
-
             <!-- Artwork Card: We're Calling Terminator-->
             <article class="group">
                 <div class="aspect-[4/5] overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8">
@@ -610,6 +576,40 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
                     <p class="mt-1 text-sm text-[#77716a]">
                         {{ t('inkSports.we_are_calling_terminator_dimensions') }}
+                    </p>
+                </div>
+            </article>
+
+            <!-- Artwork Card: Rhythmic gymnastics-->
+            <article class="group">
+                <div class="aspect-[4/5] overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8">
+                    <button
+                            type="button"
+                            class="block w-full h-full cursor-zoom-in"
+                            @click="openArtwork($event.currentTarget)"
+                            :aria-label="t('inkSports.view_rhythmic_gymnastics_in_large')">
+                        <img
+                                src="/collections/ink/sports/images/rhythmicGymnastics.JPG"
+         srcset="/collections/ink/sports/images/rhythmicGymnastics-600w.JPG 600w, /collections/ink/sports/images/rhythmicGymnastics-1200w.JPG 1200w"
+         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+         data-full="/collections/ink/sports/images/rhythmicGymnastics-full.JPG" decoding="async"
+                                :alt="t('inkSports.rhythmic_gymnastics_ink_drawing_by')"
+                                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                                loading="lazy"/>
+                    </button>
+                </div>
+
+                <div class="pt-4">
+                    <h2 class="text-xl font-medium text-[#252525]">
+                        {{ t('inkSports.rhythmic_gymnastics') }}
+                    </h2>
+
+                    <p class="mt-1 text-sm text-[#77716a]">
+                        {{ t('inkSports.2008_ink_on_paper') }}
+                    </p>
+
+                    <p class="mt-1 text-sm text-[#77716a]">
+                        {{ t('inkSports.dimensions_35_21_cm') }}
                     </p>
                 </div>
             </article>
