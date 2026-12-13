@@ -362,15 +362,17 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                     gap-12 lg:gap-20
                     items-start">
                 <!-- Image -->
+                <!-- Temporary photo until a larger one is found: the original is 959px wide,
+                     so it is capped at 480px to stay sharp on high-resolution screens -->
                 <div class="overflow-hidden">
 
-                    <img src="/image/sleepwalker.JPG"
-         srcset="/image/sleepwalker-600w.JPG 600w, /image/sleepwalker-1200w.JPG 1200w"
-         sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
-         data-full="/image/sleepwalker-full.JPG" decoding="async"
+                    <img src="/about/images/beyondTheVisible.JPG"
+         srcset="/about/images/beyondTheVisible-600w.JPG 600w, /about/images/beyondTheVisible.JPG 959w"
+         sizes="(min-width: 640px) 480px, 100vw"
+         width="959" height="1280" decoding="async"
                          loading="lazy"
-                         :alt="t('home.artur_gabrielyan_artwork')"
-                         class="w-full h-auto object-cover">
+                         :alt="t('about.artur_in_a_venetian_mask')"
+                         class="w-full max-w-[480px] h-auto object-cover">
                 </div>
                 <!-- Text -->
                 <div class="max-w-xl lg:pt-4">
