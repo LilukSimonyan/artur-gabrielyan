@@ -366,9 +366,9 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 <div class="overflow-hidden">
 
                     <img src="/about/images/biography.JPG"
-         srcset="/about/images/biography-600w.JPG 600w, /about/images/biography-1200w.JPG 1200w, /about/images/biography.JPG 1237w"
+         srcset="/about/images/biography-600w.JPG 600w, /about/images/biography-1200w.JPG 1200w, /about/images/biography.JPG 2315w"
          sizes="(min-width: 640px) 480px, 100vw"
-         width="1237" height="1710" decoding="async"
+         width="2315" height="3200" decoding="async"
                          loading="lazy"
                          :alt="t('about.artur_with_arms_crossed')"
                          class="w-full max-w-[480px] h-auto object-cover">

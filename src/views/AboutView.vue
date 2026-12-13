@@ -320,10 +320,10 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                     rounded-2xl">
           <img
                   src="/about/images/aboutTheArtist.JPG"
-         srcset="/about/images/aboutTheArtist-600w.JPG 600w, /about/images/aboutTheArtist-1200w.JPG 1200w, /about/images/aboutTheArtist.JPG 1597w"
+         srcset="/about/images/aboutTheArtist-600w.JPG 600w, /about/images/aboutTheArtist-1200w.JPG 1200w, /about/images/aboutTheArtist.JPG 3006w"
          sizes="(min-width: 1280px) 576px, (min-width: 768px) 50vw, 100vw"
-         width="1597" height="1532" loading="lazy" decoding="async"
-                  :alt="t('about.artur_in_a_rocking_chair')"
+         width="3006" height="2160" loading="lazy" decoding="async"
+                  :alt="t('about.artur_portrait')"
                   class="w-full h-auto object-cover"
           />
         </div>
