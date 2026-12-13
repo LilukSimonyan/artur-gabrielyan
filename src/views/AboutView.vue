@@ -637,7 +637,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
   <!-- ARTIST'S PERSPECTIVE -->
   <section id="artist-perspective"
-           class="px-6 py-24 md:py-36
+           class="px-6 pt-12 md:pt-16 pb-24 md:pb-36
                 max-w-5xl mx-auto fade-in">
 
     <div class="max-w-4xl mx-auto text-center">

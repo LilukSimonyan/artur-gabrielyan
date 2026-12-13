@@ -341,7 +341,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
     <!-- Biography Section -->
     <section id="biography"
-             class="py-24 lg:py-32 px-6 bg-[#f7f4ee]">
+             class="pt-24 lg:pt-32 pb-10 lg:pb-12 px-6 bg-[#f7f4ee]">
         <div class="max-w-7xl mx-auto">
             <!-- Section Heading -->
             <div class="mb-16 lg:mb-20">
@@ -362,16 +362,15 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                     gap-12 lg:gap-20
                     items-start">
                 <!-- Image -->
-                <!-- Temporary photo until a larger one is found: the original is 959px wide,
-                     so it is capped at 480px to stay sharp on high-resolution screens -->
+                <!-- The original is only 780px wide, so the photo is capped at 480px -->
                 <div class="overflow-hidden">
 
-                    <img src="/about/images/beyondTheVisible.JPG"
-         srcset="/about/images/beyondTheVisible-600w.JPG 600w, /about/images/beyondTheVisible.JPG 959w"
+                    <img src="/about/images/biography.JPG"
+         srcset="/about/images/biography-600w.JPG 600w, /about/images/biography.JPG 780w"
          sizes="(min-width: 640px) 480px, 100vw"
-         width="959" height="1280" decoding="async"
+         width="780" height="896" decoding="async"
                          loading="lazy"
-                         :alt="t('about.artur_in_a_venetian_mask')"
+                         :alt="t('about.artur_on_a_windowsill')"
                          class="w-full max-w-[480px] h-auto object-cover">
                 </div>
                 <!-- Text -->
@@ -426,7 +425,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
     <!-- Collections Section -->
     <section id="collections"
-             class="fade-in max-w-7xl mx-auto px-6 py-24 lg:py-32">
+             class="fade-in max-w-7xl mx-auto px-6 pt-10 lg:pt-12 pb-16 lg:pb-20">
         <!-- Section Heading -->
         <div class="mb-16 lg:mb-20">
             <p class="text-xs sm:text-sm uppercase
