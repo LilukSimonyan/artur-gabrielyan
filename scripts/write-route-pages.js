@@ -35,7 +35,6 @@ const PERSON = {
   sameAs: [
     'https://www.instagram.com/arthur.gabrielyan.iron',
     'https://www.facebook.com/arthurgabrielyangallery',
-    'https://www.youtube.com/@arthurgabrielyan2822',
     'https://t.me/arthurgabrielyanart',
   ],
 }

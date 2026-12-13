@@ -2,6 +2,7 @@
 // Ink drawings album: Provocative Surrealism
 import { ref } from 'vue'
 import { useLegacyPage } from '../composables/useLegacyPage'
+import { SHOW_WOOD } from '../routeTable'
 import { t, localePath } from '../i18n'
 import LanguageSwitcher from '../components/LanguageSwitcher.vue'
 
@@ -77,7 +78,7 @@ const artworks = [
                     <div class="w-52 rounded-xl border border-[#ded9d0] bg-[#f7f4ee] relative z-10 shadow-lg p-2">
                         <a :href="localePath('/collections/oil')" class="block px-4 py-3 rounded-lg hover:bg-[#ebe6dd] transition-colors">{{ t('common.oil_paintings') }}</a>
                         <a :href="localePath('/collections/ink')" class="block px-4 py-3 rounded-lg hover:bg-[#ebe6dd] transition-colors">{{ t('common.ink_drawings') }}</a>
-                        <a :href="localePath('/collections/wood')" class="block px-4 py-3 rounded-lg hover:bg-[#ebe6dd] transition-colors">{{ t('common.wood_sculptures') }}</a>
+                        <a v-if="SHOW_WOOD" :href="localePath('/collections/wood')" class="block px-4 py-3 rounded-lg hover:bg-[#ebe6dd] transition-colors">{{ t('common.wood_sculptures') }}</a>
                     </div>
                 </div>
             </div>
@@ -166,28 +167,6 @@ const artworks = [
                     </svg>
                 </a>
 
-                <!-- YouTube -->
-                <a href="https://www.youtube.com/@arthurgabrielyan2822"
-                   class="text-[#55514c] hover:text-[#111] transition-colors"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   :aria-label="t('common.youtube')">
-
-                    <svg width="18"
-                         height="18"
-                         viewBox="0 0 24 24"
-                         fill="none"
-                         stroke="currentColor"
-                         stroke-width="1.7"
-                         stroke-linecap="round"
-                         stroke-linejoin="round"
-                         aria-hidden="true">
-
-                        <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96C18.88 4 12 4 12 4s-6.88 0-8.6.46A2.78 2.78 0 0 0 1.46 6.42 29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.94 1.96C5.12 20 12 20 12 20s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/>
-
-                        <polygon points="10 15 15 12 10 9 10 15"/>
-                    </svg>
-                </a>
 
             </div>
 
@@ -213,7 +192,7 @@ const artworks = [
             <a :href="localePath('/')" class="mobile-nav-link">{{ t('common.home') }}</a>
             <a :href="localePath('/collections/oil')" class="mobile-nav-link">{{ t('common.oil_paintings') }}</a>
             <a :href="localePath('/collections/ink')" class="mobile-nav-link">{{ t('common.ink_drawings') }}</a>
-            <a :href="localePath('/collections/wood')" class="mobile-nav-link">{{ t('common.wood_sculptures') }}</a>
+            <a v-if="SHOW_WOOD" :href="localePath('/collections/wood')" class="mobile-nav-link">{{ t('common.wood_sculptures') }}</a>
             <a :href="localePath('/about')" class="mobile-nav-link">{{ t('common.biography') }}</a>
             <a :href="localePath('/contact')" class="mobile-nav-link">{{ t('common.contact') }}</a>
         </nav>
@@ -413,13 +392,6 @@ const artworks = [
                rel="noopener noreferrer"
                class="hover:text-[#111] transition-colors">
                 {{ t('common.facebook') }}
-            </a>
-            <span class="text-[#c2bbb2]">•</span>
-            <a href="https://www.youtube.com/@arthurgabrielyan2822"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="hover:text-[#111] transition-colors">
-                {{ t('common.youtube') }}
             </a>
         </div>
         <!-- Copyright -->

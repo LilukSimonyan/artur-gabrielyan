@@ -6,6 +6,10 @@ export const LOCALES = [
   { code: 'ru', prefix: '/ru', label: 'RU', htmlLang: 'ru' },
 ]
 
+// Wood sculptures section: set to true when the photos are ready.
+// false = the page, its menu links and the home-page card are all hidden.
+export const SHOW_WOOD = false
+
 export const PAGES = [
   { path: '/', name: 'home', view: 'HomeView', title: 'titles.home' },
   { path: '/about', name: 'about', view: 'AboutView', title: 'titles.about' },
@@ -26,7 +30,7 @@ export const PAGES = [
   { path: '/collections/ink/timeAndSpace', name: 'ink-time-and-space', view: 'InkTimeAndSpaceView', title: 'titles.inkTimeAndSpace' },
   { path: '/collections/ink/sins', name: 'ink-sins', view: 'InkSinsView', title: 'titles.inkSins' },
   { path: '/collections/ink/lightAndShadowOfDarkness', name: 'ink-light-and-shadow', view: 'InkLightAndShadowOfDarknessView', title: 'titles.inkLightAndShadow' },
-  { path: '/collections/wood', name: 'wood', view: 'WoodView', title: 'titles.wood' },
+  ...(SHOW_WOOD ? [{ path: '/collections/wood', name: 'wood', view: 'WoodView', title: 'titles.wood' }] : []),
 ]
 
 // Old .html addresses keep working by redirecting to the new ones
@@ -39,7 +43,7 @@ export const REDIRECTS = {
   '/collections/ink/inkIndex.html': '/collections/ink',
   '/collections/ink/sports/sportsIndex.html': '/collections/ink/sports',
   '/collections/ink/pomegranates/pomegranatesIndex.html': '/collections/ink/pomegranates',
-  '/collections/wood/woodIndex.html': '/collections/wood',
+  ...(SHOW_WOOD ? { '/collections/wood/woodIndex.html': '/collections/wood' } : {}),
   '/hy': '/am',
 }
 

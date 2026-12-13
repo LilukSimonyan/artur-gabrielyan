@@ -2,6 +2,7 @@
 // Converted from /aboutMeIndex.html
 import { ref } from 'vue'
 import { useLegacyPage } from '../composables/useLegacyPage'
+import { SHOW_WOOD } from '../routeTable'
 import { t, localePath } from '../i18n'
 import LanguageSwitcher from '../components/LanguageSwitcher.vue'
 
@@ -82,7 +83,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
               {{ t('common.ink_drawings') }}
             </a>
 
-            <a :href="localePath('/collections/wood')"
+            <a v-if="SHOW_WOOD" :href="localePath('/collections/wood')"
                class="block px-4 py-3 rounded-lg
                 hover:bg-[#ebe6dd]
                 transition-colors">
@@ -181,35 +182,6 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
         </svg>
       </a>
 
-      <!-- YouTube -->
-      <a href="https://www.youtube.com/@arthurgabrielyan2822"
-         target="_blank"
-         rel="noopener noreferrer"
-         :aria-label="t('common.youtube')"
-         class="hover:text-[#111] transition-colors">
-        <svg width="18"
-             height="18"
-             viewBox="0 0 24 24"
-             fill="none"
-             stroke="currentColor"
-             stroke-width="2"
-             stroke-linecap="round"
-             stroke-linejoin="round"
-             aria-hidden="true">
-          <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-1.96
-                     C18.88 4 12 4 12 4s-6.88 0-8.6.46
-                     A2.78 2.78 0 0 0 1.46 6.42
-                     29 29 0 0 0 1 12
-                     a29 29 0 0 0 .46 5.58
-                     2.78 2.78 0 0 0 1.94 1.96
-                     C5.12 20 12 20 12 20
-                     s6.88 0 8.6-.46
-                     a2.78 2.78 0 0 0 1.94-1.96
-                     A29 29 0 0 0 23 12
-                     a29 29 0 0 0-.46-5.58z"/>
-          <polygon points="10 15 15 12 10 9 10 15"/>
-        </svg>
-      </a>
     </div>
 
     <LanguageSwitcher compact class="hidden lg:flex" />
@@ -251,7 +223,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
          class="hover:text-[#111]">
         {{ t('common.ink_drawings') }}
       </a>
-      <a :href="localePath('/collections/wood')"
+      <a v-if="SHOW_WOOD" :href="localePath('/collections/wood')"
          class="hover:text-[#111]">
         {{ t('common.wood_sculptures') }}
       </a>
@@ -280,11 +252,6 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
          target="_blank"
          rel="noopener noreferrer">
         {{ t('common.facebook') }}
-      </a>
-      <a href="https://www.youtube.com/@arthurgabrielyan2822"
-         target="_blank"
-         rel="noopener noreferrer">
-        {{ t('common.youtube') }}
       </a>
     </div>
   
@@ -751,13 +718,6 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
            rel="noopener noreferrer"
            class="hover:text-[#111] transition-colors">
           {{ t('common.facebook') }}
-        </a>
-        <span class="text-[#c2bbb2]">•</span>
-        <a href="https://www.youtube.com/@arthurgabrielyan2822"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="hover:text-[#111] transition-colors">
-          {{ t('common.youtube') }}
         </a>
       </div>
       <!-- Copyright -->
