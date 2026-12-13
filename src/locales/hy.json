@@ -114,11 +114,11 @@
   "oil": {
     "the_art_of_oil_painting": "Յուղանկարչության արվեստը",
     "explore_oil_paintings_by_artur": "Արթուր Գաբրիելյանի յուղանկարները, որտեղ մարդկային զգացմունքները, հիշողությունը և անձնական փորձառությունը ձև են ստանում գույնի և ֆակտուրայի միջոցով։",
-    "view_kind_indifferent_and_evil": "Դիտել «Բարի, Անտարբեր և Չար» եռանկարը մեծ չափսով",
+    "view_kind_indifferent_and_evil": "Դիտել «Բարի, Անտարբեր, Չար» եռանկարը մեծ չափսով",
     "kind_part_of_the_triptych": "Բարի — եռանկարի մաս",
     "indifferent_part_of_the_triptych": "Անտարբեր — եռանկարի մաս",
     "evil_part_of_the_triptych": "Չար — եռանկարի մաս",
-    "kind_indifferent_and_evil": "Բարի, Անտարբեր և Չար",
+    "kind_indifferent_and_evil": "Բարի, Անտարբեր, Չար",
     "2023_oil_on_canvas_triptych": "2023 · Կտավ, յուղաներկ · Եռանկար",
     "dimensions_60_120_cm_overall": "Չափսեր՝ 60 × 120 սմ (ընդհանուր)",
     "view_late_pregnancy_in_large": "Դիտել «Ուշացած հղիությունը» մեծ չափսով",
@@ -338,7 +338,10 @@
     "genetic_junk_alt": "Գենետիկական թափոն — Արթուր Գաբրիելյանի գրչանկար",
     "the_exile_and_the_recluse": "Աքսորյալն ու մենակյացը",
     "view_the_exile_and_the_recluse": "Դիտել «Աքսորյալն ու մենակյացը» մեծ չափսով",
-    "the_exile_and_the_recluse_alt": "Աքսորյալն ու մենակյացը — Արթուր Գաբրիելյանի գրչանկար"
+    "the_exile_and_the_recluse_alt": "Աքսորյալն ու մենակյացը — Արթուր Գաբրիելյանի գրչանկար",
+    "kind_indifferent_and_evil": "Բարի, Անտարբեր, Չար",
+    "view_kind_indifferent_and_evil": "Դիտել «Բարի, Անտարբեր, Չար»-ը մեծ չափսով",
+    "kind_indifferent_and_evil_alt": "Բարի, Անտարբեր, Չար — Արթուր Գաբրիելյանի գրչանկար"
   },
   "inkProvocativeSurrealism": {
     "eyebrow": "Թուղթ, գրիչ",

@@ -114,11 +114,11 @@
   "oil": {
     "the_art_of_oil_painting": "The Art of Oil Painting",
     "explore_oil_paintings_by_artur": "Explore oil paintings by Artur Gabrielyan, where human emotion, memory, and personal experience take shape through color and texture.",
-    "view_kind_indifferent_and_evil": "View Kind, Indifferent, and Evil triptych in large size",
+    "view_kind_indifferent_and_evil": "View «Kind. Indifferent. Evil.» triptych in large size",
     "kind_part_of_the_triptych": "Kind — part of the triptych",
     "indifferent_part_of_the_triptych": "Indifferent — part of the triptych",
     "evil_part_of_the_triptych": "Evil — part of the triptych",
-    "kind_indifferent_and_evil": "Kind, Indifferent, and Evil",
+    "kind_indifferent_and_evil": "Kind. Indifferent. Evil.",
     "2023_oil_on_canvas_triptych": "2023 · Oil on canvas · Triptych",
     "dimensions_60_120_cm_overall": "Dimensions: 60 × 120 cm (overall)",
     "view_late_pregnancy_in_large": "View Late Pregnancy in large size",
@@ -338,7 +338,10 @@
     "genetic_junk_alt": "Genetic Junk — ink drawing by Artur Gabrielyan",
     "the_exile_and_the_recluse": "The Exile and The Recluse",
     "view_the_exile_and_the_recluse": "View «The Exile and The Recluse» in large size",
-    "the_exile_and_the_recluse_alt": "The Exile and The Recluse — ink drawing by Artur Gabrielyan"
+    "the_exile_and_the_recluse_alt": "The Exile and The Recluse — ink drawing by Artur Gabrielyan",
+    "kind_indifferent_and_evil": "Kind. Indifferent. Evil.",
+    "view_kind_indifferent_and_evil": "View «Kind. Indifferent. Evil.» in large size",
+    "kind_indifferent_and_evil_alt": "Kind. Indifferent. Evil. — ink drawing by Artur Gabrielyan"
   },
   "inkProvocativeSurrealism": {
     "eyebrow": "Ink on paper",

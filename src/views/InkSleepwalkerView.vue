@@ -31,6 +31,7 @@ const artworks = [
   { key: 'let_them_hope', file: 'letThemHope', height: 30, width: 28, year: 2010 },
   { key: 'flight_of_the_bat', file: 'flightOfTheBat', height: 35, width: 27, year: 2006 },
   { key: 'remember_me_like_this', file: 'rememberMeLikeThis', height: 43, width: 37, year: 2018 },
+  { key: 'kind_indifferent_and_evil', file: 'kindIndifferentEvil', height: 42, width: 59, year: 2006, wide: true },
   { key: 'genetic_junk', file: 'geneticJunk', height: 39, width: 32, year: 2006 },
   { key: 'the_exile_and_the_recluse', file: 'theExileAndTheRecluse', height: 42, width: 30, year: 2020 },
 ].map((a) => {
@@ -39,7 +40,8 @@ const artworks = [
   return {
     ...a,
     src: `${base}.JPG`,
-    srcset: `${base}-600w.JPG 600w, ${base}-1200w.JPG 1200w`,
+    // a wide drawing fills a whole row, so it also offers the 3200px copy
+    srcset: `${base}-600w.JPG 600w, ${base}-1200w.JPG 1200w` + (a.wide ? `, ${base}.JPG 3200w` : ``),
     full: `${base}-full.JPG`,
   }
 })
@@ -240,21 +242,27 @@ const artworks = [
     <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
-            <article v-for="art in artworks" :key="art.key" class="group">
-                <div class="aspect-[4/5] overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8">
+            <!-- `wide` drawings take a whole row and keep their own proportions -->
+            <article v-for="art in artworks" :key="art.key" class="group"
+                     :class="{ 'sm:col-span-2 lg:col-span-3': art.wide }">
+                <div class="overflow-hidden bg-[#ebe6dd] rounded-sm p-4 sm:p-8"
+                     :class="{ 'aspect-[4/5]': !art.wide }">
                     <button
                             type="button"
-                            class="block w-full h-full cursor-zoom-in"
+                            class="block w-full cursor-zoom-in"
+                            :class="{ 'h-full': !art.wide }"
                             @click="openArtwork($event.currentTarget)"
                             :aria-label="t(`inkSleepwalker.view_${art.key}`)">
                         <img
                                 :src="art.src"
                                 :srcset="art.srcset"
-                                sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                                :sizes="art.wide ? '(min-width: 1280px) 1216px, 100vw' : '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw'"
                                 :data-full="art.full"
                                 decoding="async"
                                 :alt="t(`inkSleepwalker.${art.key}_alt`)"
-                                class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                                class="w-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                                :class="art.wide ? 'h-auto' : 'h-full'"
+                                :style="art.wide ? { aspectRatio: `${art.width} / ${art.height}` } : null"
                                 loading="lazy"/>
                     </button>
                 </div>

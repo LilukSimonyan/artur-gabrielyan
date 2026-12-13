@@ -114,11 +114,11 @@
   "oil": {
     "the_art_of_oil_painting": "Искусство масляной живописи",
     "explore_oil_paintings_by_artur": "Картины Артура Габриеляна, написанные маслом, в которых человеческие эмоции, память и личный опыт обретают форму через цвет и фактуру.",
-    "view_kind_indifferent_and_evil": "Открыть триптих «Добрый, Равнодушный и Злой» в большом размере",
+    "view_kind_indifferent_and_evil": "Открыть триптих «Добрый. Равнодушный. Злой.» в большом размере",
     "kind_part_of_the_triptych": "Добрый — часть триптиха",
     "indifferent_part_of_the_triptych": "Равнодушный — часть триптиха",
     "evil_part_of_the_triptych": "Злой — часть триптиха",
-    "kind_indifferent_and_evil": "Добрый, Равнодушный и Злой",
+    "kind_indifferent_and_evil": "Добрый. Равнодушный. Злой.",
     "2023_oil_on_canvas_triptych": "2023 · Холст, масло · Триптих",
     "dimensions_60_120_cm_overall": "Размер: 60 × 120 см (общий)",
     "view_late_pregnancy_in_large": "Открыть «Поздняя беременность» в большом размере",
@@ -340,7 +340,10 @@
     "genetic_junk_alt": "Генетический хлам — рисунок шариковой ручкой Артура Габриеляна",
     "the_exile_and_the_recluse": "Изгнанник и отшельник",
     "view_the_exile_and_the_recluse": "Открыть «Изгнанник и отшельник» в большом размере",
-    "the_exile_and_the_recluse_alt": "Изгнанник и отшельник — рисунок шариковой ручкой Артура Габриеляна"
+    "the_exile_and_the_recluse_alt": "Изгнанник и отшельник — рисунок шариковой ручкой Артура Габриеляна",
+    "kind_indifferent_and_evil": "Добрый. Равнодушный. Злой.",
+    "view_kind_indifferent_and_evil": "Открыть «Добрый. Равнодушный. Злой.» в большом размере",
+    "kind_indifferent_and_evil_alt": "Добрый. Равнодушный. Злой. — рисунок шариковой ручкой Артура Габриеляна"
   },
   "inkProvocativeSurrealism": {
     "eyebrow": "Бумага, шариковая ручка",

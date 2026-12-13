@@ -210,7 +210,7 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
             <!-- Artwork cards will be added here -->
 
-            <!-- Artwork Card: Kind, Indifferent, and Evil -->
+            <!-- Artwork Card: Kind. Indifferent. Evil. -->
             <article class="group sm:col-span-2 lg:col-span-3">
                 <div class="bg-[#ebe6dd] rounded-sm p-4 sm:p-8">
                     <button
