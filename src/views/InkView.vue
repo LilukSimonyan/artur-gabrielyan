@@ -145,6 +145,14 @@ const albums = [
     cover: img('redThreat', 'redThreat'),
     back: [img('redThreat', 'returnOfTheRed')],
   },
+  {
+    key: 'he',
+    path: '/collections/ink/he',
+    count: 2,
+    years: '2004–2014',
+    cover: img('he', 'selfPortrait'),
+    back: [img('he', 'portrait')],
+  },
 ]
 
 // "12 drawings" with the right plural form for each language

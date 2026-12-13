@@ -224,7 +224,10 @@
     "cocktails_album_alt": "Cocktails — ink drawing album by Artur Gabrielyan",
     "red_threat": "Red Threat",
     "explore_red_threat_album": "Explore Red Threat album",
-    "red_threat_album_alt": "Red Threat — ink drawing album by Artur Gabrielyan"
+    "red_threat_album_alt": "Red Threat — ink drawing album by Artur Gabrielyan",
+    "he": "He",
+    "explore_he_album": "Explore He album",
+    "he_album_alt": "He — ink drawing album by Artur Gabrielyan"
   },
   "inkSports": {
     "the_art_of_sport": "The Art of Sport",
@@ -836,6 +839,20 @@
     "view_return_of_the_red": "View «Return of the Red» in large size",
     "return_of_the_red_alt": "Return of the Red — ink drawing by Artur Gabrielyan"
   },
+  "inkHe": {
+    "eyebrow": "Ink on paper",
+    "collection_title": "He",
+    "intro": "Explore the He collection of ink drawings by Artur Gabrielyan.",
+    "ink_on_paper": "Ink on paper",
+    "dimensions": "Dimensions:",
+    "cm": "cm",
+    "self_portrait": "Self-Portrait",
+    "view_self_portrait": "View «Self-Portrait» in large size",
+    "self_portrait_alt": "Self-Portrait — ink drawing by Artur Gabrielyan",
+    "portrait": "Portrait",
+    "view_portrait": "View «Portrait» in large size",
+    "portrait_alt": "Portrait — ink drawing by Artur Gabrielyan"
+  },
   "wood": {
     "the_art_of_wood_sculptures": "The Art of Wood Sculptures",
     "explore_wood_sculptures_by_artur": "Explore wood sculptures by Artur Gabrielyan, where human emotion, memory, and personal experience take shape through color and texture.",
@@ -874,6 +891,7 @@
     "inkTimeAndSpace": "Artur Gabrielyan | Ink Drawings | Time and Space",
     "inkSins": "Artur Gabrielyan | Ink Drawings | Sins",
     "inkCocktails": "Artur Gabrielyan | Ink Drawings | Cocktails",
-    "inkRedThreat": "Artur Gabrielyan | Ink Drawings | Red Threat"
+    "inkRedThreat": "Artur Gabrielyan | Ink Drawings | Red Threat",
+    "inkHe": "Artur Gabrielyan | Ink Drawings | He"
   }
 }
