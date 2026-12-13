@@ -370,10 +370,11 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 
     <div class="grid grid-cols-1 md:grid-cols-2
                 gap-14 lg:gap-20
-                items-start">
+                items-stretch">
 
-      <!-- TITLE -->
-      <div>
+      <!-- TITLE + PHOTO: on wider screens the photo fills the height left under the title,
+           so it always lines up with the end of the text column, whatever the language -->
+      <div class="flex flex-col">
         <p class="text-sm uppercase
                       tracking-[0.22em]
                       text-[#99928a]">
@@ -386,6 +387,21 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                        tracking-tight">
           {{ t('about.beyond_the_visible') }}
         </h2>
+
+        <!-- md+: the box takes the free height; the photo is laid over it so it never makes the row taller -->
+        <div class="mt-8 md:relative md:flex-1 md:min-h-[260px]">
+          <img
+                  src="/about/images/beyondTheVisible.JPG"
+                  srcset="/about/images/beyondTheVisible-600w.JPG 600w, /about/images/beyondTheVisible.JPG 959w"
+                  sizes="(min-width: 768px) 320px, 320px"
+                  width="959" height="1280"
+                  loading="lazy" decoding="async"
+                  :alt="t('about.artur_in_a_venetian_mask')"
+                  class="w-full max-w-xs
+                         md:absolute md:inset-y-0 md:left-0 md:w-auto md:h-full md:max-w-full
+                         rounded-2xl object-cover"
+          />
+        </div>
       </div>
 
       <!-- TEXT -->
