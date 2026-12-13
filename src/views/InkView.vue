@@ -36,7 +36,7 @@ const albums = [
   {
     key: 'constitution',
     path: '/collections/ink/constitution',
-    count: 20,
+    count: 19,
     years: '2002–2025',
     cover: img('constitution', 'theBreak'),
     back: [img('constitution', 'theDiscoverer'), img('constitution', 'urbanization')],
@@ -76,7 +76,7 @@ const albums = [
   {
     key: 'witch',
     path: '/collections/ink/witch',
-    count: 11,
+    count: 12,
     years: '2006–2022',
     cover: img('witch', 'crazySun'),
     back: [img('witch', 'confessionOfTheHolyFather'), img('witch', 'witchsCircle')],
@@ -136,6 +136,14 @@ const albums = [
     years: '2020–2025',
     cover: img('cocktails', 'bloodyMary'),
     back: [img('cocktails', 'tolerance')],
+  },
+  {
+    key: 'red_threat',
+    path: '/collections/ink/redThreat',
+    count: 2,
+    years: '2014–2019',
+    cover: img('redThreat', 'redThreat'),
+    back: [img('redThreat', 'returnOfTheRed')],
   },
 ]
 

@@ -221,7 +221,10 @@
     "sins_album_alt": "Sins — ink drawing album by Artur Gabrielyan",
     "cocktails": "Cocktails",
     "explore_cocktails_album": "Explore Cocktails album",
-    "cocktails_album_alt": "Cocktails — ink drawing album by Artur Gabrielyan"
+    "cocktails_album_alt": "Cocktails — ink drawing album by Artur Gabrielyan",
+    "red_threat": "Red Threat",
+    "explore_red_threat_album": "Explore Red Threat album",
+    "red_threat_album_alt": "Red Threat — ink drawing album by Artur Gabrielyan"
   },
   "inkSports": {
     "the_art_of_sport": "The Art of Sport",
@@ -435,10 +438,7 @@
     "public_opinion_alt": "Public Opinion — ink drawing by Artur Gabrielyan",
     "false_propaganda": "False Propaganda/Against Art",
     "view_false_propaganda": "View «False Propaganda/Against Art» in large size",
-    "false_propaganda_alt": "False Propaganda/Against Art — ink drawing by Artur Gabrielyan",
-    "beware": "Beware",
-    "view_beware": "View «Beware» in large size",
-    "beware_alt": "Beware — ink drawing by Artur Gabrielyan"
+    "false_propaganda_alt": "False Propaganda/Against Art — ink drawing by Artur Gabrielyan"
   },
   "inkHypnosis": {
     "eyebrow": "Ink on paper",
@@ -639,7 +639,10 @@
     "yelena_alt": "Yelena — ink drawing by Artur Gabrielyan",
     "she_is_dancing": "Danced",
     "view_she_is_dancing": "View «Danced» in large size",
-    "she_is_dancing_alt": "Danced — ink drawing by Artur Gabrielyan"
+    "she_is_dancing_alt": "Danced — ink drawing by Artur Gabrielyan",
+    "beware": "Beware",
+    "view_beware": "View «Beware» in large size",
+    "beware_alt": "Beware — ink drawing by Artur Gabrielyan"
   },
   "inkTimeAndSpace": {
     "eyebrow": "Ink on paper",
@@ -804,6 +807,20 @@
     "view_tolerance": "View «Tolerance» in large size",
     "tolerance_alt": "Tolerance — ink drawing by Artur Gabrielyan"
   },
+  "inkRedThreat": {
+    "eyebrow": "Ink on paper",
+    "collection_title": "Red Threat",
+    "intro": "Explore the Red Threat collection of ink drawings by Artur Gabrielyan.",
+    "ink_on_paper": "Ink on paper",
+    "dimensions": "Dimensions:",
+    "cm": "cm",
+    "red_threat": "Red Threat",
+    "view_red_threat": "View «Red Threat» in large size",
+    "red_threat_alt": "Red Threat — ink drawing by Artur Gabrielyan",
+    "return_of_the_red": "Return of the Red",
+    "view_return_of_the_red": "View «Return of the Red» in large size",
+    "return_of_the_red_alt": "Return of the Red — ink drawing by Artur Gabrielyan"
+  },
   "wood": {
     "the_art_of_wood_sculptures": "The Art of Wood Sculptures",
     "explore_wood_sculptures_by_artur": "Explore wood sculptures by Artur Gabrielyan, where human emotion, memory, and personal experience take shape through color and texture.",
@@ -841,6 +858,7 @@
     "inkWitch": "Artur Gabrielyan | Ink Drawings | Witch",
     "inkTimeAndSpace": "Artur Gabrielyan | Ink Drawings | Time and Space",
     "inkSins": "Artur Gabrielyan | Ink Drawings | Sins",
-    "inkCocktails": "Artur Gabrielyan | Ink Drawings | Cocktails"
+    "inkCocktails": "Artur Gabrielyan | Ink Drawings | Cocktails",
+    "inkRedThreat": "Artur Gabrielyan | Ink Drawings | Red Threat"
   }
 }

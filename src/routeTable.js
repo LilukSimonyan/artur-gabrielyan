@@ -31,6 +31,7 @@ export const PAGES = [
   { path: '/collections/ink/sins', name: 'ink-sins', view: 'InkSinsView', title: 'titles.inkSins' },
   { path: '/collections/ink/lightAndShadowOfDarkness', name: 'ink-light-and-shadow', view: 'InkLightAndShadowOfDarknessView', title: 'titles.inkLightAndShadow' },
   { path: '/collections/ink/cocktails', name: 'ink-cocktails', view: 'InkCocktailsView', title: 'titles.inkCocktails' },
+  { path: '/collections/ink/redThreat', name: 'ink-red-threat', view: 'InkRedThreatView', title: 'titles.inkRedThreat' },
   ...(SHOW_WOOD ? [{ path: '/collections/wood', name: 'wood', view: 'WoodView', title: 'titles.wood' }] : []),
 ]
 
