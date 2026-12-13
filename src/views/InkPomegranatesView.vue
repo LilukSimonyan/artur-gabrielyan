@@ -19,7 +19,7 @@ const artworks = [
   { key: 'another_prayer', file: 'anotherPrayer', height: 43, width: 30, year: 2011 },
   { key: 'gods_cracked_fund', file: 'godsCrackedFund', height: 31, width: 34, year: 2006 },
   { key: 'loss', file: 'loss', height: 28, width: 22, year: 2009 },
-  { key: 'form_and_essence', file: 'formAndEssence', year: 2010, noFull: true },
+  { key: 'form_and_essence', file: 'formAndEssence', height: 22, width: 17, year: 2010, noFull: true },
 ].map((a) => {
   // encodeURI: spaces/Cyrillic are escaped; the comma stays (valid in srcset, it is not followed by a space)
   const base = encodeURI(`${DIR}${a.file}`)
