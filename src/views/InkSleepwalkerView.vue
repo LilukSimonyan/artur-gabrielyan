@@ -12,9 +12,9 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 })
 
 // The drawings, in display order. `file` is the image name in English (camelCase) in
-// originals/collections/ink/sleapwalker/images; `npm run images` makes the web copies.
+// originals/collections/ink/sleepwalker/images; `npm run images` makes the web copies.
 // Size and year live here, not in the file name.
-const DIR = '/collections/ink/sleapwalker/images/'
+const DIR = '/collections/ink/sleepwalker/images/'
 const artworks = [
   { key: 'sleepwalker', file: 'sleepwalker', height: 41, width: 30, year: 2008 },
   { key: 'great_mother_svenya', file: 'greatMotherSvenya', height: 33, width: 23, year: 2010 },
@@ -220,22 +220,22 @@ const artworks = [
     <section class="max-w-7xl mx-auto">
         <div class="max-w-2xl mb-12">
             <p class="text-sm uppercase tracking-[0.2em] text-[#8a8175] mb-4">
-                {{ t('inkSleapwalker.eyebrow') }}
+                {{ t('inkSleepwalker.eyebrow') }}
             </p>
 
             <h1 class="text-3xl sm:text-4xl md:text-6xl font-medium text-[#252525] mb-6">
-                {{ t('inkSleapwalker.collection_title') }}
+                {{ t('inkSleepwalker.collection_title') }}
             </h1>
 
             <p class="text-base md:text-lg leading-relaxed text-[#686159]">
-                {{ t('inkSleapwalker.intro') }}
+                {{ t('inkSleepwalker.intro') }}
             </p>
         </div>
     </section>
 </main>
 
 <!-- Sleepwalker - Ink Drawings Gallery -->
-<section id="sleapwalker-gallery" class="px-6 pb-24">
+<section id="sleepwalker-gallery" class="px-6 pb-24">
     <div class="max-w-7xl mx-auto">
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
 
@@ -245,14 +245,14 @@ const artworks = [
                             type="button"
                             class="block w-full h-full cursor-zoom-in"
                             @click="openArtwork($event.currentTarget)"
-                            :aria-label="t(`inkSleapwalker.view_${art.key}`)">
+                            :aria-label="t(`inkSleepwalker.view_${art.key}`)">
                         <img
                                 :src="art.src"
                                 :srcset="art.srcset"
                                 sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
                                 :data-full="art.full"
                                 decoding="async"
-                                :alt="t(`inkSleapwalker.${art.key}_alt`)"
+                                :alt="t(`inkSleepwalker.${art.key}_alt`)"
                                 class="w-full h-full object-contain transition-transform duration-500 group-hover:scale-[1.02]"
                                 loading="lazy"/>
                     </button>
@@ -260,15 +260,15 @@ const artworks = [
 
                 <div class="pt-4">
                     <h2 class="text-xl font-medium text-[#252525]">
-                        {{ t(`inkSleapwalker.${art.key}`) }}
+                        {{ t(`inkSleepwalker.${art.key}`) }}
                     </h2>
 
                     <p class="mt-1 text-sm text-[#77716a]">
-                        {{ art.year }} · {{ t('inkSleapwalker.ink_on_paper') }}
+                        {{ art.year }} · {{ t('inkSleepwalker.ink_on_paper') }}
                     </p>
 
                     <p class="mt-1 text-sm text-[#77716a]">
-                        {{ t('inkSleapwalker.dimensions') }} {{ art.height }} × {{ art.width }} {{ t('inkSleapwalker.cm') }}
+                        {{ t('inkSleepwalker.dimensions') }} {{ art.height }} × {{ art.width }} {{ t('inkSleepwalker.cm') }}
                     </p>
                 </div>
             </article>

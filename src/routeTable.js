@@ -18,8 +18,8 @@ export const PAGES = [
   { path: '/collections/ink', name: 'ink', view: 'InkView', title: 'titles.ink' },
   { path: '/collections/ink/sports', name: 'ink-sports', view: 'InkSportsView', title: 'titles.inkSports' },
   { path: '/collections/ink/pomegranates', name: 'ink-pomegranates', view: 'InkPomegranatesView', title: 'titles.inkPomegranates' },
-  { path: '/collections/ink/sleapwalker', name: 'ink-sleapwalker', view: 'InkSleapwalkerView', title: 'titles.inkSleapwalker' },
-  { path: '/collections/ink/provocativeSurrelism', name: 'ink-provocative-surrealism', view: 'InkProvocativeSurrealismView', title: 'titles.inkProvocativeSurrealism' },
+  { path: '/collections/ink/sleepwalker', name: 'ink-sleepwalker', view: 'InkSleepwalkerView', title: 'titles.inkSleepwalker' },
+  { path: '/collections/ink/provocativeSurrealism', name: 'ink-provocative-surrealism', view: 'InkProvocativeSurrealismView', title: 'titles.inkProvocativeSurrealism' },
   { path: '/collections/ink/constitution', name: 'ink-constitution', view: 'InkConstitutionView', title: 'titles.inkConstitution' },
   { path: '/collections/ink/hypnosis', name: 'ink-hypnosis', view: 'InkHypnosisView', title: 'titles.inkHypnosis' },
   { path: '/collections/ink/mushrooms', name: 'ink-mushrooms', view: 'InkMushroomsView', title: 'titles.inkMushrooms' },
@@ -47,6 +47,13 @@ export const REDIRECTS = {
   '/collections/ink/pomegranates/pomegranatesIndex.html': '/collections/ink/pomegranates',
   ...(SHOW_WOOD ? { '/collections/wood/woodIndex.html': '/collections/wood' } : {}),
   '/hy': '/am',
+  // Album addresses that were misspelled before; old links keep working in every language
+  ...Object.fromEntries(
+    LOCALES.flatMap((l) => [
+      [localePath('/collections/ink/sleapwalker', l.code), localePath('/collections/ink/sleepwalker', l.code)],
+      [localePath('/collections/ink/provocativeSurrelism', l.code), localePath('/collections/ink/provocativeSurrealism', l.code)],
+    ]),
+  ),
 }
 
 export const NOT_FOUND_TITLE = 'titles.notFound'

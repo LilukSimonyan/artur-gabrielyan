@@ -186,9 +186,9 @@
     "drawings_other": "{n} drawings",
     "sports_album_alt": "Sports — ink drawing album by Artur Gabrielyan",
     "pomegranates_album_alt": "Pomegranates — ink drawing album by Artur Gabrielyan",
-    "explore_sleapwalker_album": "Explore The Sleepwalker album",
-    "sleapwalker_album_alt": "The Sleepwalker — ink drawing album by Artur Gabrielyan",
-    "sleapwalker": "The Sleepwalker",
+    "explore_sleepwalker_album": "Explore The Sleepwalker album",
+    "sleepwalker_album_alt": "The Sleepwalker — ink drawing album by Artur Gabrielyan",
+    "sleepwalker": "The Sleepwalker",
     "explore_provocative_surrealism_album": "Explore Provocative Surrealism album",
     "provocative_surrealism_album_alt": "Provocative Surrealism — ink drawing album by Artur Gabrielyan",
     "provocative_surrealism": "Provocative Surrealism",
@@ -281,7 +281,7 @@
     "we_are_calling_terminator_year": "2020 · Ink on paper",
     "we_are_calling_terminator_dimensions": "Dimensions: 30 × 30 cm"
   },
-  "inkSleapwalker": {
+  "inkSleepwalker": {
     "eyebrow": "Ink on paper",
     "collection_title": "The Sleepwalker",
     "intro": "Explore The Sleepwalker collection of ink drawings by Artur Gabrielyan, where dreams, fears and memories wander between sleep and waking.",
@@ -847,7 +847,7 @@
     "wood": "Artur Gabrielyan | Wood Sculptures",
     "notFound": "404 — Page not found | Artur Gabrielyan",
     "inkLightAndShadow": "Artur Gabrielyan | Ink Drawings | Light and Shadow of Darkness",
-    "inkSleapwalker": "Artur Gabrielyan | Ink Drawings | The Sleepwalker",
+    "inkSleepwalker": "Artur Gabrielyan | Ink Drawings | The Sleepwalker",
     "inkProvocativeSurrealism": "Artur Gabrielyan | Ink Drawings | Provocative Surrealism",
     "inkConstitution": "Artur Gabrielyan | Ink Drawings | Constitution",
     "inkHypnosis": "Artur Gabrielyan | Ink Drawings | Hypnosis",

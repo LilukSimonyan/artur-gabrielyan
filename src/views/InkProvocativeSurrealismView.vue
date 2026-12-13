@@ -12,9 +12,9 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
 })
 
 // The drawings, in display order. `file` is the image name in English (camelCase) in
-// originals/collections/ink/provocativeSurrelism/images; `npm run images` makes the web copies.
+// originals/collections/ink/provocativeSurrealism/images; `npm run images` makes the web copies.
 // Size and year live here, not in the file name.
-const DIR = '/collections/ink/provocativeSurrelism/images/'
+const DIR = '/collections/ink/provocativeSurrealism/images/'
 const artworks = [
   { key: 'chain_of_reproduction', file: 'chainOfReproduction', height: 30, width: 42, year: 2022 },
   { key: 'dont_do_it', file: 'dontDoIt', height: 35, width: 27, year: 2016 },

@@ -18,20 +18,20 @@ const img = (dir, name) => {
 }
 const albums = [
   {
-    key: 'sleapwalker',
-    path: '/collections/ink/sleapwalker',
+    key: 'sleepwalker',
+    path: '/collections/ink/sleepwalker',
     count: 16,
     years: '2004–2018',
-    cover: img('sleapwalker', 'sleepwalker'),
-    back: [img('sleapwalker', 'toreador1'), img('sleapwalker', 'theMisanthropesDream')],
+    cover: img('sleepwalker', 'sleepwalker'),
+    back: [img('sleepwalker', 'toreador1'), img('sleepwalker', 'theMisanthropesDream')],
   },
   {
     key: 'provocative_surrealism',
-    path: '/collections/ink/provocativeSurrelism',
+    path: '/collections/ink/provocativeSurrealism',
     count: 10,
     years: '2016–2025',
-    cover: img('provocativeSurrelism', 'imNotAWhore'),
-    back: [img('provocativeSurrelism', 'chainOfReproduction'), img('provocativeSurrelism', 'turboLover')],
+    cover: img('provocativeSurrealism', 'imNotAWhore'),
+    back: [img('provocativeSurrealism', 'chainOfReproduction'), img('provocativeSurrealism', 'turboLover')],
   },
   {
     key: 'constitution',
