@@ -20,8 +20,8 @@ const albums = [
   {
     key: 'sleepwalker',
     path: '/collections/ink/sleepwalker',
-    count: 16,
-    years: '2004–2018',
+    count: 17,
+    years: '2004–2020',
     cover: img('sleepwalker', 'sleepwalker'),
     back: [img('sleepwalker', 'toreador1'), img('sleepwalker', 'theMisanthropesDream')],
   },
@@ -76,7 +76,7 @@ const albums = [
   {
     key: 'witch',
     path: '/collections/ink/witch',
-    count: 12,
+    count: 13,
     years: '2006–2022',
     cover: img('witch', 'crazySun'),
     back: [img('witch', 'confessionOfTheHolyFather'), img('witch', 'witchsCircle')],
