@@ -34,6 +34,7 @@ const artworks = [
   { key: 'time_killer', file: 'timeKiller', height: 43, width: 30, year: 2003 },
   { key: 'light_of_knowledge', file: 'theLightOfKnowledgeInTheDesertOfFools', height: 54, width: 63, year: 1999 },
   { key: 'time', file: 'time', height: 69, width: 54, year: 1999 },
+  { key: 'there_is_no_time_to_think_about_time', file: 'thereIsNoTimeToThinkAboutTime', height: 30, width: 24, year: 2021 },
 ].map((a) => {
   // encodeURI: spaces/Cyrillic are escaped; the comma stays (valid in srcset, it is not followed by a space)
   const base = encodeURI(`${DIR}${a.file}`)

@@ -60,7 +60,7 @@ const albums = [
   {
     key: 'hypnosis',
     path: '/collections/ink/hypnosis',
-    count: 10,
+    count: 11,
     years: '2002–2025',
     cover: img('hypnosis', 'guest'),
     back: [img('hypnosis', 'theHypnotist'), img('hypnosis', 'hallucinationCatcher')],
@@ -84,7 +84,7 @@ const albums = [
   {
     key: 'time_and_space',
     path: '/collections/ink/timeAndSpace',
-    count: 18,
+    count: 19,
     years: '1999–2023',
     cover: img('timeAndSpace', 'lunarTide'),
     back: [img('timeAndSpace', 'spaceLocust'), img('timeAndSpace', 'butterflyEffect')],

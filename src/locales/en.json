@@ -476,7 +476,10 @@
     "outsiders_alt": "Outsiders — ink drawing by Artur Gabrielyan",
     "agoraphobia": "Agoraphobia",
     "view_agoraphobia": "View «Agoraphobia» in large size",
-    "agoraphobia_alt": "Agoraphobia — ink drawing by Artur Gabrielyan"
+    "agoraphobia_alt": "Agoraphobia — ink drawing by Artur Gabrielyan",
+    "black_white": "Black-White",
+    "view_black_white": "View «Black-White» in large size",
+    "black_white_alt": "Black-White — ink drawing by Artur Gabrielyan"
   },
   "inkMushrooms": {
     "eyebrow": "Ink on paper",
@@ -704,7 +707,10 @@
     "light_of_knowledge_alt": "The Light of Knowledge in the Desert of Fools — ink drawing by Artur Gabrielyan",
     "time": "Time",
     "view_time": "View «Time» in large size",
-    "time_alt": "Time — ink drawing by Artur Gabrielyan"
+    "time_alt": "Time — ink drawing by Artur Gabrielyan",
+    "there_is_no_time_to_think_about_time": "There’s no time to think about time",
+    "view_there_is_no_time_to_think_about_time": "View «There’s no time to think about time» in large size",
+    "there_is_no_time_to_think_about_time_alt": "There’s no time to think about time — ink drawing by Artur Gabrielyan"
   },
   "inkSins": {
     "eyebrow": "Ink on paper",
