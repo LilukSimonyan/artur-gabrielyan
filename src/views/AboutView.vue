@@ -400,11 +400,11 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
         <div class="mt-8 md:relative md:flex-1 md:min-h-[260px]">
           <img
                   src="/about/images/beyondTheVisible.JPG"
-                  srcset="/about/images/beyondTheVisible-600w.JPG 600w, /about/images/beyondTheVisible.JPG 959w"
+                  srcset="/about/images/beyondTheVisible-600w.JPG 600w, /about/images/beyondTheVisible.JPG 958w"
                   sizes="(min-width: 768px) 320px, 320px"
-                  width="959" height="1280"
+                  width="958" height="1056"
                   loading="lazy" decoding="async"
-                  :alt="t('about.artur_in_a_venetian_mask')"
+                  :alt="t('about.artur_at_the_easel')"
                   class="w-full max-w-xs
                          md:absolute md:inset-y-0 md:left-0 md:w-auto md:h-full md:max-w-full
                          rounded-2xl object-cover"
