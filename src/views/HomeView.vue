@@ -366,11 +366,11 @@ const { toggleMenu, closeMobileMenu, goBack, openArtwork, openTriptych, closeArt
                 <div class="overflow-hidden">
 
                     <img src="/about/images/biography.JPG"
-         srcset="/about/images/biography-600w.JPG 600w, /about/images/biography.JPG 780w"
+         srcset="/about/images/biography-600w.JPG 600w, /about/images/biography-1200w.JPG 1200w, /about/images/biography.JPG 1237w"
          sizes="(min-width: 640px) 480px, 100vw"
-         width="780" height="896" decoding="async"
+         width="1237" height="1710" decoding="async"
                          loading="lazy"
-                         :alt="t('about.artur_on_a_windowsill')"
+                         :alt="t('about.artur_with_arms_crossed')"
                          class="w-full max-w-[480px] h-auto object-cover">
                 </div>
                 <!-- Text -->
